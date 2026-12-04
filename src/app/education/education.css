@@ -1,0 +1,19 @@
+.education-item {
+  padding: 16px 20px;
+  border-left: 4px solid rgb(79, 70, 229);
+  border-radius: 8px;
+  background: rgb(248, 250, 252);
+}
+
+.education-item h3 {
+  margin: 0 0 4px;
+  color: rgb(15, 23, 42);
+}
+
+.education-item p {
+  margin: 4px 0;
+}
+
+.years {
+  color: rgb(100, 116, 139);
+}
