@@ -1,23 +1,26 @@
 .profile-card {
-  border: 1px solid rgb(240, 240, 240);
-  border-radius: 12px;
-  padding: 20px;
-  margin: 20px 0;
-  background: rgb(255, 255, 255);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+border: 1px solid rgb(203, 213, 225);
+border-left: 5px solid rgb(79, 70, 229);
+border-radius: 12px;
+padding: 20px;
+margin: 20px 0;
+background: rgb(248, 250, 252);
+color: rgb(30, 41, 59);
+box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
 }
 
 .profile-card h2 {
-  margin-top: 0;
-  color: rgb(0, 86, 179);
+margin-top: 0;
+color: rgb(15, 23, 42);
 }
 
 .tag {
-  display: inline-block;
-  padding: 6px 12px;
-  border-radius: 25px;
-  background: rgba(0, 86, 179, 0.1);
-  color: rgb(0, 86, 179);
-  font-size: 0.85rem;
-  font-weight: 600;
+display: inline-block;
+padding: 6px 12px;
+border-radius: 25px;
+background: rgb(238, 242, 255);
+border: 1px solid rgb(199, 210, 254);
+color: rgb(67, 56, 202);
+font-size: 0.85rem;
+font-weight: 600;
 }
