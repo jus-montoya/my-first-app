@@ -1,0 +1,74 @@
+h1 {
+  color: rgb(15, 23, 42);
+}
+
+.lead,
+.hint {
+  color: rgb(100, 116, 139);
+}
+
+.demo {
+  padding: 4px 20px 16px;
+  border: 1px solid rgb(226, 232, 240);
+  border-radius: 10px;
+}
+
+.demo code {
+  color: rgb(79, 70, 229);
+}
+
+progress {
+  width: 100%;
+  height: 18px;
+  accent-color: rgb(79, 70, 229);
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 16px;
+  background: rgb(79, 70, 229);
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: rgb(148, 163, 184);
+  cursor: not-allowed;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid rgb(203, 213, 225);
+  border-radius: 6px;
+  font: inherit;
+}
+
+.preview {
+  margin-top: 16px;
+  padding: 4px 16px;
+  border-left: 4px solid rgb(79, 70, 229);
+  background: rgb(238, 242, 255);
+}
+
+.preview-label {
+  color: rgb(79, 70, 229);
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}

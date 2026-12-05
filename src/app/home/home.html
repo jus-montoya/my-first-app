@@ -1,0 +1,29 @@
+<main class="resume">
+  <app-header
+    [fullName]="fullName"
+    [location]="location"
+    [email]="email"
+    [phone]="phone"
+    [profile]="profile" />
+
+  <app-profile-card></app-profile-card>
+
+  <app-education
+  [school]="school"
+  [program]="program"
+  [years]="educationYears" />
+
+  <app-skills
+    [skills]="skills"
+    (skillSelected)="onSkillSelected($event)" />
+
+  <section class="interaction">
+    <h2>Angular Interaction</h2>
+    <p>{{ message }}</p>
+    <!-- <button (click)="showMessage()">Click Me</button> -->
+  </section>
+
+  <app-footer
+    [fullName]="fullName"
+    [proficiencies]="proficiencies" />
+</main>

@@ -32,3 +32,22 @@ width: 64px;
 height: 3px;
 background: linear-gradient(90deg, rgb(79, 70, 229), rgb(16, 185, 129));
 }
+
+.resume {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 32px;
+  color: rgb(30, 41, 59);
+  background: white;
+  border-top: 6px solid rgb(79, 70, 229);
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.12);
+}
+
+@media (max-width: 600px) {
+  .resume {
+    margin: 12px;
+    padding: 18px;
+    border-radius: 10px;
+  }
+}
